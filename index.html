@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fadz_72's QA Portfolio</title>
+  <style>
+    body {
+      background-color: #0d1117;
+      color: #c9d1d9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      padding: 30px 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .card {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      max-width: 800px;
+      width: 100%;
+      padding: 25px 30px;
+      margin-bottom: 20px;
+      box-sizing: border-box;
+    }
+    .header-card {
+      text-align: center;
+    }
+    h1 {
+      color: #38bdf8;
+      margin: 0 0 8px 0;
+      font-size: 2rem;
+    }
+    h2 {
+      color: #38bdf8;
+      margin-top: 0;
+      border-bottom: 1px solid #30363d;
+      padding-bottom: 10px;
+      font-size: 1.4rem;
+    }
+    h3 {
+      color: #58a6ff;
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+    .subtitle {
+      color: #8b949e;
+      margin-bottom: 18px;
+    }
+    .badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .badge {
+      background-color: #21262d;
+      border: 1px solid #30363d;
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 0.9rem;
+      color: #e6edf3;
+      text-decoration: none;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+    a.badge:hover {
+      border-color: #38bdf8;
+      background-color: #282e36;
+      color: #38bdf8;
+    }
+    ul {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+    pre {
+      background-color: #010409;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 15px;
+      overflow-x: auto;
+      font-family: Consolas, monospace;
+      font-size: 0.9rem;
+      color: #e6edf3;
+      line-height: 1.5;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      background-color: #0d1117;
+    }
+    th, td {
+      border: 1px solid #30363d;
+      padding: 10px 12px;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+    th {
+      background-color: #21262d;
+      color: #38bdf8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Card -->
+  <div class="card header-card">
+    <h1>Fadz_72's Portfolio</h1>
+    <div class="subtitle">Roblox QA Tester • Bug Hunter • Server Stress Tester</div>
+    <div class="badges">
+      <a class="badge" href="https://roblox.com" target="_blank" rel="noopener noreferrer">🎮 Roblox: Fadz_72</a>
+      <span class="badge">💻 Platform: PC (Windows 10)</span>
+      <span class="badge">💬 Discord: cosmetice </span>
+      <span class="badge">🌍 Timezone: GMT / UK</span>
+    </div>
+  </div>
+
+  <!-- About Me Card -->
+  <div class="card">
+    <h2>👋 About Me</h2>
+    <p>
+      I am a reliable Roblox QA tester on Windows 10 PC who knows how to break games before real players do. I do not just play normally—I push mechanics to their limits, test weird edge cases, and check every button to catch hidden bugs, map holes, and UI glitches before updates drop.
+    </p>
+    <p>
+      Whenever I find a problem, I record clear video clips, grab F9 console logs, and write simple step-by-step instructions so developers can fix the issue right away without wasting time.
+    </p>
+  </div>
+
+  <!-- Roblox QA Testing Card -->
+  <div class="card">
+    <h2>🐞 1. Roblox QA Testing</h2>
+    
+    <h3>📋 How I Test</h3>
+    <ul>
+      <li><strong>Device &amp; OS:</strong> PC (Windows 10)</li>
+      <li><strong>What I Look For:</strong> Map holes, broken buttons, item duplication, server lag bugs, and red F9 console errors</li>
+      <li><strong>My Proof:</strong> Short, clear screen recordings + exact steps to repeat every bug</li>
+    </ul>
+
+    <h3>📊 Past Testing &amp; Projects</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Game / Server</th>
+          <th>Role</th>
+          <th>What I Found</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Example Game 1</td>
+          <td>QA Tester</td>
+          <td>Caught checkpoint skips &amp; broken shop buttons</td>
+        </tr>
+        <tr>
+          <td>Example Game 2</td>
+          <td>Server Stress Tester</td>
+          <td>Found a trade glitch when servers were full</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>📝 Example Bug Report</h3>
+    <pre>Title: [UI] Shop buttons overlap when resizing game window
+Severity: Medium (Hard to click buy)
+Platform: PC (Windows 10)
+Steps to Repeat:
+1. Join the game on Windows 10 PC.
+2. Click the 'Shop' button on the left side of the screen.
+3. Resize the Roblox window or look at the bottom of the shop menu.
+What Should Happen: All buttons fit neatly inside the box.
+What Actually Happens: The 'Buy' button covers the 'X' close button.</pre>
+  </div>
+
+</body>
+</html>
