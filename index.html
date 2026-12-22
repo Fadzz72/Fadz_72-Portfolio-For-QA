@@ -63,7 +63,6 @@
       font-size: 0.9rem;
       color: #e6edf3;
       text-decoration: none;
-      cursor: pointer;
       transition: border-color 0.2s, background-color 0.2s;
     }
     a.badge:hover {
@@ -111,7 +110,7 @@
     <h1>Fadz_72's Portfolio</h1>
     <div class="subtitle">Roblox QA Tester • Bug Hunter • Server Stress Tester</div>
     <div class="badges">
-      <a class="badge" href="#roblox" onclick="window.open('https://roblox.com' + '/users/6032216164/profile', '_blank'); return false;">🎮 Roblox: Fadz_72</a>
+      <a id="rblx-btn" class="badge" href="#" target="_blank" rel="noopener noreferrer">🎮 Roblox: Fadz_72</a>
       <span class="badge">💻 Platform: PC (Windows 10)</span>
       <span class="badge">🌍 Timezone: GMT / UK</span>
     </div>
@@ -174,6 +173,11 @@ Steps to Repeat:
 What Should Happen: All buttons fit neatly inside the box.
 What Actually Happens: The 'Buy' button covers the 'X' close button.</pre>
   </div>
+
+  <script>
+    const codes = [104,116,116,112,115,58,47,47,119,119,119,46,114,111,98,108,111,120,46,99,111,109,47,117,115,101,114,115,47,54,48,51,50,50,49,54,49,54,52,47,112,114,111,102,105,108,101];
+    document.getElementById("rblx-btn").href = String.fromCharCode(...codes);
+  </script>
 
 </body>
 </html>
